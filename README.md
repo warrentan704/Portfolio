@@ -1,7 +1,7 @@
 # Hi, I'm Warren 👋 
 ### Data Insights Professional | Business Intelligence Specialist
 
-Welcome to my data space! I specialize in translating complex, messy datasets into clear, actionable business strategies. I focus on optimising operations, building scalable data pipelines, and creating intuitive executive dashboards.
+Welcome to my data space! I specialise in translating complex, messy datasets into clear, actionable business strategies. I focus on optimising operations, building scalable data pipelines, and creating intuitive executive dashboards.
 
 - 💼 Available for: Data Analyst, BI Analyst, or Product Analyst roles
 - 🌱 Currently learning: Advanced Data Modeling
